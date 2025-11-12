@@ -1,5 +1,11 @@
 @import 'primeicons/primeicons.css';
 
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Nunito', sans-serif;
+}
+
 :root {
   --space: 32px;
   --margin: 160px;
@@ -7,12 +13,6 @@
   --text: #052a75;
   --background: #f4f4f4;
   --brightness: 0.9;
-}
-
-* {
-  margin: 0;
-  box-sizing: border-box;
-  font-family: 'Nunito', sans-serif;
 }
 
 .container {
@@ -41,4 +41,27 @@ a {
 
 a:hover {
   color: var(--brand);
+}
+
+small {
+  display: block;
+  margin: 12px 0;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--brand);
+}
+
+.center {
+  text-align: center;
+}
+
+.primary-button {
+  color: var(--background);
+  background-color: var(--brand);
+  border: none;
+}
+
+.primary-button:hover {
+  filter: brightness(var(--brightness));
 }
